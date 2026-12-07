@@ -16,7 +16,7 @@
   "dependencies": {
     "@tanstack/react-query": "^5.100.14",
     "diff": "^9.0.0",
-    "react": "^19.2.5",
+    "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-markdown": "^10.1.0",
     "react-router-dom": "^7.18.2",
